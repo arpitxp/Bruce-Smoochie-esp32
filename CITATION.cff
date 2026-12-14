@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata below."
+type: software
+title: "Bruce Smoochie: ESP32-S3 Wireless Security Research Deck"
+authors:
+  - family-names: Dhameliya
+    given-names: Arpit
+url: "https://github.com/arpitxp/Bruce-Smoochie-esp32"
