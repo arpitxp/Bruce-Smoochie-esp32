@@ -1,3 +1,9 @@
+# ESP32-S3 Pin Assignments — Smoochie Board
+
+> **Battery gauge wiring correction:** GPIO42 is not ADC-capable on ESP32-S3 and is used for SD card CS. Connect the midpoint of a 100 kΩ / 100 kΩ battery divider to **GPIO10 (ADC1_CH9)**. Move display RES from GPIO10 to **GPIO43**. Shared ground required. This assumes a single-cell Li-ion battery. Never connect battery positive directly to an ESP32 GPIO.
+>
+> Battery positive → 100 kΩ → GPIO10 midpoint → 100 kΩ → GND.
+
 > **Battery gauge wiring correction:** GPIO42 is not an ADC input on ESP32-S3 and is reserved for SD card chip select in this pin map. Connect the midpoint of a 100 kΩ / 100 kΩ battery divider to **GPIO10 (ADC1_CH9)**. Move the display RES wire from GPIO10 to **GPIO43**. Keep GPIO42 assigned to SD CS. This assumes a single-cell Li-ion battery and common ground.
 >
 > Divider wiring: battery positive → 100 kΩ → GPIO10 midpoint → 100 kΩ → GND. Never connect battery positive directly to an ESP32 GPIO. Use the matching Smoochie firmware profile documented in the firmware repository.
@@ -34,7 +40,7 @@ Microcontroller: **ESP32-S3 WROOM-1 N16R8** (16MB Flash / 8MB PSRAM)
 | VCC | — | 3.3V |
 | SCL | Yellow | GPIO 12 |
 | SDA | Blue | GPIO 11 |
-| RES | Green | GPIO 10 |
+| RES | Green | GPIO 43 |
 | DC | Purple | GPIO 9 |
 | CS | Pink | GPIO 46 |
 | BLK | Light Blue | GPIO 3 |
